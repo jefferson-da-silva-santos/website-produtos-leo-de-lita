@@ -52,7 +52,7 @@ const Inicio = () => {
           </h1>
 
           <p className="group-header__header__header-secundary__text">
-            Temos produtos deliciosos para todos os gostos, oferecemos uma variedade irresistível de sabor com qualidade. <strong>{textVideo} </strong>
+            Bolachas artesanais de Jaboatão dos Guararapes para todos os gostos, com uma variedade irresistível de sabor e qualidade. <strong>{textVideo} </strong>
           </p>
 
           <a href="#servicos" className="group-header__header__header-secundary__btn" > Nossos produtos <i className='bx bx-chevron-down'></i> </a>

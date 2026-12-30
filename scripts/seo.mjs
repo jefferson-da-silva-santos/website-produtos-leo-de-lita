@@ -31,6 +31,10 @@ if (existsSync('scripts/seo-pages.mjs')) {
   pages.push(...(await extra(SITE)));
 }
 
+/* Páginas de scripts/buscas.mjs: já chegam prontas em dist/, só entram no sitemap e no llms.txt. */
+const buscas = existsSync('buscas.json') ? JSON.parse(await readFile('buscas.json', 'utf8')).pages : [];
+const buscaUrl = (p) => `${SITE}/${p.slug}/`;
+
 /* ---------- Limpeza ---------- */
 const clean = (value) => {
   if (typeof value === 'string') return PLACEHOLDER.test(value) ? undefined : value;
@@ -188,14 +192,16 @@ if (!site.keepSitemap) {
   const urls = pages.filter((p) => !p.canonical).map((p) => `  <url>\n    <loc>${SITE}${p.path}</loc>\n    <lastmod>${p.lastmod ?? today}</lastmod>\n  </url>`);
   sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }
-await save('sitemap.xml', sitemap);
+const buscaUrls = buscas.map((p) => `  <url>\n    <loc>${buscaUrl(p)}</loc>\n    <lastmod>${p.lastmod ?? today}</lastmod>\n  </url>\n`).join('');
+await save('sitemap.xml', sitemap.replace('</urlset>', () => `${buscaUrls}</urlset>`));
 
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'meta-externalagent', 'Amazonbot', 'DuckAssistBot', 'MistralAI-User', 'CCBot'];
 const rules = ['Allow: /', ...(site.disallow ?? []).map((p) => `Disallow: ${p}`)].join('\n');
 await save('robots.txt', `User-agent: *\n${rules}\n\n${AI_BOTS.map((b) => `User-agent: ${b}`).join('\n')}\n${rules}\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 const llms = toOfficial(await read('llms.txt'));
-if (llms) await save('llms.txt', llms.split('\n').filter((line) => !PLACEHOLDER.test(line)).join('\n'));
+const buscaLinks = buscas.length ? `\n## Páginas por assunto\n${buscas.map((p) => `- [${p.short}](${buscaUrl(p)}): ${p.description}`).join('\n')}\n` : '';
+if (llms) await save('llms.txt', `${llms.split('\n').filter((line) => !PLACEHOLDER.test(line)).join('\n').trimEnd()}\n${buscaLinks}`);
 
 /* Sites sem .htaccess próprio: um domínio só, páginas prontas e o resto no app. */
 if (!site.keepHtaccess) {

@@ -1,0 +1,257 @@
+{
+  "theme": {
+    "bg": "#ffffff",
+    "text": "#1d1640",
+    "muted": "#5b567a",
+    "soft": "#f3f1fb",
+    "line": "#d9d4ef",
+    "accent": "#f7c500",
+    "onAccent": "#1d1640",
+    "link": "#2a0fa1",
+    "bar": "#2a0fa1",
+    "barText": "#ffffff",
+    "logo": "/fotos/logo.webp",
+    "logoHeight": 60,
+    "icon": "https://raw.githubusercontent.com/jefferson-da-silva-santos/imagens-projetos/refs/heads/main/BolachasLeoDeLita/favicon.ico",
+    "head": "'Montserrat',sans-serif",
+    "body": "'Montserrat',sans-serif",
+    "headWeight": 700,
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap",
+    "radius": "24px",
+    "radiusBtn": "999px",
+    "ratio": "1/1"
+  },
+  "business": {
+    "type": "Organization",
+    "name": "Produtos Léo de Lita",
+    "telephone": "+55-81-98847-4038",
+    "whatsapp": "5581988474038",
+    "address": {
+      "addressLocality": "Jaboatão dos Guararapes",
+      "addressRegion": "PE"
+    },
+    "sameAs": [
+      "https://www.instagram.com/produtosleodelita"
+    ],
+    "cta": "Falar no WhatsApp",
+    "ctaShort": "WhatsApp",
+    "homeLabel": "Ver todos os produtos",
+    "tagline": "Sabor e qualidade em cada mordida desde 2014.",
+    "lines": [
+      "Produtos Léo de Lita",
+      "Jaboatão dos Guararapes - PE",
+      "WhatsApp (81) 98847-4038"
+    ],
+    "links": [
+      [
+        "Instagram @produtosleodelita",
+        "https://www.instagram.com/produtosleodelita"
+      ]
+    ]
+  },
+  "pages": [
+    {
+      "slug": "bolacha-tipo-maragogi",
+      "short": "Bolacha tipo Maragogi",
+      "title": "Bolacha tipo Maragogi em Pernambuco | Léo de Lita",
+      "description": "Bolacha tipo Maragogi feita em Jaboatão dos Guararapes (PE): doce, salgada, suíça, integral e mais. Conheça os sabores da Léo de Lita.",
+      "h1": "Bolacha tipo Maragogi",
+      "lead": "A bolacha artesanal que não falta na mesa do Nordeste, feita em Jaboatão dos Guararapes desde 2014.",
+      "image": {
+        "src": "/fotos/bolacha-doce.webp",
+        "alt": "Pacote de bolacha doce tipo Maragogi da Léo de Lita",
+        "whole": true,
+        "w": 400,
+        "h": 689
+      },
+      "sections": [
+        {
+          "h": "Os sabores",
+          "p": [],
+          "list": [
+            [
+              "Doce",
+              "Crocante e boa com café."
+            ],
+            [
+              "Salgada",
+              "Combina com queijo e manteiga."
+            ],
+            [
+              "Suíça",
+              "Sabor clássico, com toque amanteigado."
+            ],
+            [
+              "Integral",
+              "Para o lanche do dia a dia."
+            ],
+            [
+              "Praeirinha",
+              "Sabor caseiro."
+            ],
+            [
+              "Nazaré",
+              "Simples e tradicional."
+            ]
+          ]
+        },
+        {
+          "h": "Como servir",
+          "p": [
+            "No café da manhã, com queijo coalho ou manteiga. À tarde, com café coado. Em festa, coloque na mesa de frios no lugar da torrada."
+          ]
+        },
+        {
+          "h": "Para manter crocante",
+          "p": [
+            "Depois de aberto, feche bem o pacote ou passe para um pote com tampa. Guarde em lugar seco, longe do fogão."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Onde a bolacha é feita?",
+          "Em Jaboatão dos Guararapes, Pernambuco."
+        ],
+        [
+          "Como faço para comprar?",
+          "Fale pelo WhatsApp e informe a sua cidade."
+        ],
+        [
+          "Vocês têm sequilhos e torradinhas?",
+          "Sim. Veja as outras páginas logo abaixo."
+        ]
+      ],
+      "message": "Olá! Quero comprar as bolachas Léo de Lita."
+    },
+    {
+      "slug": "torradinhas-de-alho-cebola-e-queijo",
+      "short": "Torradinhas de alho, cebola e queijo",
+      "title": "Torradinha de alho, cebola e queijo | Léo de Lita",
+      "description": "Torradinhas de alho, cebola e queijo da Léo de Lita, feitas em Jaboatão (PE). Ideias para servir com caldo, salada e petisco.",
+      "h1": "Torradinhas de alho, cebola e queijo",
+      "lead": "Três sabores para beliscar, colocar no caldo ou dar crocância à salada.",
+      "image": {
+        "src": "/fotos/torradinha-de-alho.webp",
+        "alt": "Pacote de torradinhas sabor alho da Léo de Lita",
+        "whole": true,
+        "w": 400,
+        "h": 778
+      },
+      "sections": [
+        {
+          "h": "Qual sabor combina com quê",
+          "p": [],
+          "list": [
+            [
+              "Alho",
+              "Caldo verde, sopa de feijão e churrasco."
+            ],
+            [
+              "Cebola",
+              "Patês, requeijão e saladas."
+            ],
+            [
+              "Queijo",
+              "Sozinha, na hora do filme ou do jogo."
+            ]
+          ]
+        },
+        {
+          "h": "Ideias rápidas",
+          "p": [
+            "Coloque no caldo só na hora de servir, para não amolecer. Na salada, junte por último, depois do molho.",
+            "Para uma entrada simples, sirva os três sabores em potinhos com patê de atum e creme de ricota."
+          ]
+        },
+        {
+          "h": "Leve para o seu negócio",
+          "p": [
+            "Bares, restaurantes e mercados podem falar direto com a Léo de Lita pelo WhatsApp."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "A torradinha já vem temperada?",
+          "Sim, nos sabores alho, cebola e queijo."
+        ],
+        [
+          "Onde compro?",
+          "Mande mensagem com a sua cidade e receba a orientação."
+        ],
+        [
+          "Como guardar depois de aberta?",
+          "Em pote bem fechado e lugar seco."
+        ]
+      ],
+      "message": "Olá! Quero comprar as torradinhas Léo de Lita."
+    },
+    {
+      "slug": "sequilhos-artesanais",
+      "short": "Sequilhos artesanais",
+      "title": "Sequilhos artesanais em Pernambuco | Léo de Lita",
+      "description": "Sequilhos artesanais que desmancham na boca, feitos pela Léo de Lita em Jaboatão dos Guararapes (PE). Peça pelo WhatsApp.",
+      "h1": "Sequilhos artesanais",
+      "lead": "Leves, do tipo que desmancha na boca. Feitos pela Léo de Lita, em Jaboatão dos Guararapes.",
+      "image": {
+        "src": "/fotos/sequilhos-artesanais.webp",
+        "alt": "Pacote de sequilhos artesanais tipo Maragogi da Léo de Lita",
+        "whole": true,
+        "w": 400,
+        "h": 688
+      },
+      "sections": [
+        {
+          "h": "O que é sequilho",
+          "p": [
+            "É um biscoito pequeno e seco, tradicional no Brasil, feito com goma (amido). É ela que dá a textura que se desfaz na boca."
+          ]
+        },
+        {
+          "h": "Boas companhias",
+          "p": [],
+          "list": [
+            [
+              "Café coado",
+              "O par clássico."
+            ],
+            [
+              "Chá",
+              "No fim da tarde."
+            ],
+            [
+              "Doce de leite",
+              "Um pouco entre dois sequilhos."
+            ],
+            [
+              "Lembrancinha",
+              "Em saquinhos, para festa e chá de bebê."
+            ]
+          ]
+        },
+        {
+          "h": "Para quem revende",
+          "p": [
+            "Se você tem padaria, mercadinho ou lanchonete, pergunte pelo WhatsApp sobre a compra em quantidade."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Sequilho tem glúten?",
+          "A receita muda de marca para marca. Leia o rótulo da embalagem, principalmente se você tem doença celíaca."
+        ],
+        [
+          "Como manter os sequilhos sequinhos?",
+          "Pote fechado, longe da umidade."
+        ],
+        [
+          "Vocês têm outros produtos?",
+          "Sim: bolachas e torradinhas em vários sabores."
+        ]
+      ],
+      "message": "Olá! Quero comprar os sequilhos Léo de Lita."
+    }
+  ]
+}
