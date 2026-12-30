@@ -71,3 +71,13 @@ export default defineConfig([
   },
 ])
 ```
+
+## SEO
+
+`scripts/seo.mjs` roda no fim do `npm run build` e usa o `site.json`:
+
+- `url`: endereço oficial. Trocou de domínio? Mude só aqui.
+- `gscCode`: código da tag HTML do Google Search Console.
+- `pages`: título e descrição de cada página.
+
+Dados de exemplo sem preencher (`[ASSIM]`) não vão para o ar. O aviso ao Bing sai pelo `avisar-buscadores.yml` a cada publicação.
